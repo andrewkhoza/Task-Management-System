@@ -75,7 +75,6 @@ Project CRM is built for organizations that need structured task delegation acro
 <details>
 <summary><strong>Reporting & Export</strong></summary>
 
-- PDF generation (mPDF) for quotes and receipts
 - KPI dashboard cards: total tasks, overdue, active strikes, declined tasks
 - Date range and per-employee filters on all grids
 
