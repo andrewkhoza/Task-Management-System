@@ -1,0 +1,390 @@
+h1 {
+  font-weight: bold;
+  font-size: 2.2rem;
+  /* Increased from 1.8rem */
+  margin-bottom: 1rem;
+  /* Increased from 0.5rem */
+}
+
+nav.breadcrumb {
+  font-size: 1.1rem;
+  /* Increased from 0.9rem */
+  margin-bottom: 2.5rem;
+  /* Increased from 2rem */
+  color: #666;
+}
+
+nav.breadcrumb a {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 1.1rem;
+  /* Added */
+}
+
+nav.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.badge-save {
+  background-color: #d60f75;
+  color: white;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  /* Increased from 0.25rem 0.6rem */
+  border-radius: 12px;
+  font-size: 1rem;
+  /* Increased from 0.85rem */
+  position: absolute;
+  top: 12px;
+  /* Increased from 8px */
+  left: 12px;
+  /* Increased from 8px */
+  margin-left: 1.5rem;
+  z-index: 10;
+}
+
+.location,
+.promo,
+.cart-container {
+  border: 1px solid #d7e4ef;
+  border-radius: 8px;
+  /* Increased from 6px */
+  padding: 1.5rem 2rem;
+  /* Increased from 1rem 1.5rem */
+  margin-bottom: 1.5rem;
+  /* Increased from 1rem */
+}
+
+.location {
+  background: #f8faff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  /* Increased from 0.9rem */
+  color: #444;
+}
+
+.location .address-info {
+  max-width: 80%;
+}
+
+.location button {
+  background: transparent;
+  border: 2px solid #444;
+  /* Increased from 1.5px */
+  padding: 0.6rem 1.5rem;
+  /* Increased from 0.4rem 1rem */
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  /* Added */
+}
+
+.location button:hover {
+  background-color: #444;
+  color: white;
+}
+
+.location small {
+  display: block;
+  margin-top: 0.5rem;
+  /* Increased from 0.3rem */
+  color: #0275d8;
+  cursor: default;
+  font-size: 1rem;
+  /* Added */
+}
+
+.promo {
+  background: #eaf7ff;
+  color: #0073e6;
+  font-size: 1.1rem;
+  /* Increased from 0.95rem */
+  padding: 0.8rem 1.5rem;
+  /* Increased from 0.5rem 1rem */
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  /* Increased from 0.5rem */
+  border-radius: 8px;
+  /* Increased from 5px */
+}
+
+.promo svg {
+  fill: #0073e6;
+  width: 24px;
+  /* Increased from 20px */
+  height: 24px;
+  /* Increased from 20px */
+}
+
+.cart-items {
+  margin-top: 1.5rem;
+  /* Increased from 1rem */
+}
+
+.cart-item {
+  display: flex;
+  border-bottom: 2px solid #ddd;
+  /* Increased from 1px */
+  padding: 1.5rem 0;
+  /* Increased from 1rem 0 */
+  align-items: center;
+  gap: 1.5rem;
+  /* Increased from 1rem */
+  position: relative;
+}
+
+.savings {
+  color: #d60f75;
+  font-weight: 700;
+  background: #ffe5f2;
+  padding: 0.15rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+}
+
+.cart-item img {
+  width: 13rem;
+  /* Changed from max-width: 10rem */
+  height: 13rem;
+  /* Increased from 120px */
+  object-fit: contain;
+  padding: 10px;
+  /* Increased from 5px */
+  /* border-radius: 8px; Increased from 6px */
+  background: #fefefe;
+  /* border: 1px solid #eee; Added */
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-title {
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  /* Increased from 0.3rem */
+  font-size: 1.6rem;
+  /* Increased from 1.2rem */
+  line-height: 1.3;
+}
+
+.cart-item-price {
+  font-size: 1.5rem;
+  /* Increased from 1.2rem */
+  color: #03070a;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  /* Increased from 0.5rem */
+}
+
+.cart-item-qty {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid #d60f75;
+  /* Increased from 1px */
+  border-radius: 40px;
+  /* Increased from 30px */
+  overflow: hidden;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  /* Increased from 0.5rem */
+  padding: 0.2rem;
+  /* Added */
+}
+
+.cart-item-qty button {
+  background: transparent;
+  border: none;
+  color: #d60f75;
+  font-weight: 700;
+  padding: 0.3rem 1rem;
+  /* Increased from 0.2rem 0.8rem */
+  font-size: 1.5rem;
+  /* Increased from 1.2rem */
+  cursor: pointer;
+  user-select: none;
+  line-height: 1;
+}
+
+.cart-item-qty span {
+  display: inline-block;
+  min-width: 40px;
+  /* Increased from 30px */
+  text-align: center;
+  font-size: 1.2rem;
+  /* Increased from 1rem */
+  user-select: none;
+  color: black;
+  padding: 0.4rem 0;
+  /* Increased from 0.3rem 0 */
+}
+
+.cart-item-actions {
+  margin-top: 1rem;
+  /* Increased from 0.5rem */
+  font-size: 1.1rem;
+  /* Increased from 0.9rem */
+  color: #666;
+}
+
+.cart-item-actions a {
+  color: #666;
+  text-decoration: none;
+  margin-right: 1.5rem;
+  /* Increased from 1rem */
+  cursor: pointer;
+}
+
+.cart-item-actions a:hover {
+  text-decoration: underline;
+}
+
+.stock-info {
+  display: inline-block;
+  font-size: 1rem;
+  /* Increased from 0.85rem */
+  color: green;
+  border: 1px solid #81b646;
+  background: #ebf8d4;
+  padding: 0.3rem 0.8rem;
+  /* Increased from 0.15rem 0.5rem */
+  border-radius: 6px;
+  /* Increased from 5px */
+  font-weight: 600;
+  margin-top: 0.8rem;
+  /* Increased from 0.5rem */
+}
+
+.price-summary {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  /* Increased from 6px */
+  padding: 1.5rem 2rem;
+  /* Increased from 1rem 1.5rem */
+  max-width: 350px;
+  /* Increased from 300px */
+  margin-left: auto;
+  font-size: 1.1rem;
+  /* Increased from 1rem */
+}
+
+.price-summary h3 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  /* Increased from 1rem */
+  font-size: 1.5rem;
+  /* Added */
+}
+
+.price-summary .line-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  /* Increased from 0.5rem */
+}
+
+.price-summary .line-item.promotional {
+  color: #0073e6;
+}
+
+.price-summary .total {
+  font-weight: 700;
+  /* font-size: 1.5rem; Increased from 1.3rem */
+  border-top: 2px solid #ddd;
+  /* Increased from 1px */
+  padding-top: 1rem;
+  /* Increased from 0.7rem */
+  margin-top: 1rem;
+  /* Increased from 0.7rem */
+}
+
+.checkout-btn {
+  display: block;
+  background: #d60f75;
+  color: white;
+  font-weight: 900;
+  font-size: 1.4rem;
+  /* Increased from 1.2rem */
+  padding: 1.2rem;
+  /* Increased from 1rem */
+  text-align: center;
+  border-radius: 40px;
+  /* Increased from 30px */
+  margin-top: 2.5rem;
+  /* Increased from 2rem */
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  max-width: 350px;
+  /* Increased from 300px */
+  margin-left: auto;
+}
+
+.checkout-btn:hover {
+  background: #b4095a;
+}
+
+.cart-main {
+  display: flex;
+  gap: 3rem;
+  /* Increased from 2rem */
+  flex-wrap: wrap;
+}
+
+.cart-left {
+  flex: 1 1 55%;
+  min-width: 350px;
+  /* Increased from 320px */
+}
+
+.cart-right {
+  flex: 1 1 40%;
+  min-width: 320px;
+  /* Increased from 280px */
+}
+
+.cart-count-badge {
+  display: inline-block;
+  background: #d60f75;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  /* Increased from 0.8rem */
+  padding: 0.3rem 0.7rem;
+  /* Increased from 0.2rem 0.5rem */
+  border-radius: 50%;
+  margin-left: 0.8rem;
+  /* Increased from 0.5rem */
+  vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+  .cart-main {
+    flex-direction: column;
+    gap: 2rem;
+    /* Added */
+  }
+
+  .price-summary,
+  .checkout-btn {
+    max-width: 100%;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .cart-item img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}

@@ -1,0 +1,57 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.settings
+
+# Composer
+/vendor/
+composer.phar
+
+# npm
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Yii2 runtime and generated files
+/runtime/
+/frontend/runtime/
+/backend/runtime/
+/console/runtime/
+
+# Local config files
+/common/config/main-local.php
+/common/config/params-local.php
+/frontend/config/main-local.php
+/frontend/config/params-local.php
+/backend/config/main-local.php
+/backend/config/params-local.php
+/console/config/main-local.php
+/console/config/params-local.php
+
+# Uploaded files and assets
+/frontend/web/uploads/
+/frontend/web/assets/
+/backend/web/assets/
+
+# Environment directories
+/environments/dev/
+/environments/prod/
+
+# Testing
+/codeception.yml
+/tests/
+
+# Other
+*.log
+

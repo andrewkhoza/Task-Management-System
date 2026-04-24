@@ -1,0 +1,193 @@
+/* ============================================================
+   1. TABLETS & SMALL LAPTOPS (Max Width: 992px)
+   Fixes: Squashed filter bars, large overlapping cards
+   ============================================================ */
+@media (max-width: 991.98px) {
+  /* Hero: Reduce intensity of the overlap */
+  .modern-hero {
+    padding: 80px 0 100px !important;
+    margin-bottom: -50px !important;
+  }
+
+  .hero-title {
+    font-size: 2.5rem !important; /* Smaller than desktop, bigger than phone */
+  }
+
+  /* Filters: Allow them to wrap naturally */
+  .filter-container {
+    padding: 20px !important;
+    margin-top: -30px !important;
+  }
+
+  /* Make filter inputs stack in pairs instead of one long row */
+  .filter-container .col-md-4,
+  .filter-container .col-md-2,
+  .filter-container .col-md-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 10px;
+  }
+
+  .filter-container .col-md-1 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Cart & Contact Split Panels: Stack them earlier */
+  .info-panel,
+  .form-panel {
+    padding: 30px !important;
+  }
+
+  /* Hide the sticky thumbnail column on small laptops to save space */
+  .col-md-1.d-none.d-md-block {
+    display: none !important;
+  }
+}
+
+/* ============================================================
+   2. MOBILE DEVICES (Max Width: 768px)
+   Fixes: Single column layouts, font sizes, touch targets
+   ============================================================ */
+@media (max-width: 767.98px) {
+  /* Hero */
+  .modern-hero {
+    padding: 60px 0 80px !important;
+    margin-bottom: -40px !important;
+    border-radius: 0 0 20px 20px !important;
+  }
+
+  .hero-title {
+    font-size: 2rem !important;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem !important;
+    padding: 0 15px;
+  }
+
+  /* Cards: Remove negative margins that might break layout */
+  .filter-container,
+  .contact-wrapper,
+  .booking-card,
+  .details-container,
+  .cta-box {
+    margin-top: -20px !important;
+    width: 95% !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Force all filters to stack 1 per row */
+  .filter-container .col-md-4,
+  .filter-container .col-md-2,
+  .filter-container .col-md-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Contact Page: Stack panels vertically */
+  .info-panel {
+    border-radius: 20px 20px 0 0 !important;
+  }
+
+  .form-panel {
+    border-radius: 0 0 20px 20px !important;
+  }
+
+  /* Product Details: Stack images */
+  .main-img-wrapper {
+    padding: 10px !important;
+    margin-bottom: 20px;
+  }
+
+  .product-title {
+    font-size: 1.5rem !important;
+    margin-top: 10px;
+  }
+
+  .trust-strip {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .trust-item {
+    flex: 1 1 40%;
+    margin-bottom: 10px;
+  }
+
+  /* Access Key Page */
+  .auth-card {
+    margin: 0 15px;
+    padding: 25px !important;
+  }
+
+  /* Footer: Center align */
+  .modern-footer {
+    padding-top: 50px !important;
+    text-align: center;
+  }
+
+  .footer-heading {
+    margin-top: 30px;
+  }
+
+  .social-links {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .text-md-end,
+  .text-md-start {
+    text-align: center !important;
+  }
+
+  /* Hide floating header cart (ensure Navbar cart is visible) */
+  /* .floating-header-cart {
+    display: none !important;
+  } */
+}
+
+/* ============================================================
+   3. SMALL MOBILE (Max Width: 375px)
+   Fixes: iPhone SE, older Androids, very narrow screens
+   ============================================================ */
+@media (max-width: 375px) {
+  .hero-title {
+    font-size: 1.7rem !important;
+  }
+
+  .btn-glass-hero {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  /* Cart Items: Stack image on top of details */
+  /* .cart-item {
+    flex-direction: column;
+    text-align: center;
+  } */
+  /* 
+  .cart-img-wrapper {
+    margin-right: 0 !important;
+    margin-bottom: 15px;
+    width: 80px;
+    height: 80px;
+  } */
+
+  .item-details {
+    width: 100%;
+  }
+
+  .qty-control {
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .item-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
